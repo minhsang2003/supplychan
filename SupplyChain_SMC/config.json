@@ -1,0 +1,25 @@
+{
+  "dev": {
+    "SupplyChain": "0x5FbDB2315678afecb367f032d93F642f64180aa3"
+  },
+  "bnb": {
+    "AgriToken": "0x032e05833bF6B6F8CB175660108ae5be7881C3a1",
+    "Ico": "0x5AE2459A08cdc880E5A3d358C4d43714Aeefd953",
+    "SupplyChain": "0x3De0715264812dD912cB1cB2Cfd2f712A895818a"
+  },
+  "localhost": {
+    "AgriToken": "0x18F5294Fcc4D596B6db013808c1A65Ee2E1A0Df7",
+    "Ico": "0x2eBeC0A9509A88b88912542d6F700Fa10217b087",
+    "SupplyChain": "0x6F2a768761Dbd079992538F775A8C3366d59F307"
+  },
+  "sepolia": {
+    "AgriToken": "0x281dd3219032C74BC3f01c344b7CF602A412f7Bf",
+    "Ico": "0xDAC74Caf943c88f6b0BeD7D5eeC3Ab65e9F34aa5",
+    "SupplyChain": "0xA2A5cd4d1f5Cca88e0cdB93bcD2daACAf608D79F"
+  },
+  "hoodi": {
+    "AgriToken": "0x18F5294Fcc4D596B6db013808c1A65Ee2E1A0Df7",
+    "Ico": "0xD0413777181a589C294a9Bd68641f56e0Fc60270",
+    "SupplyChain": "0x2BE6832EE92A175095975590A55D9b76efe875E1"
+  }
+}
